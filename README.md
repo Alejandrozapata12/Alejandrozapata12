@@ -25,9 +25,9 @@ Mi enfoque combina el desarrollo **Full-Stack**, la integración de inteligencia
 
 Me interesa construir aplicaciones empresariales, sistemas de gestión y herramientas digitales que conecten tecnología, información y procesos de negocio.
 
-Actualmente, estoy fortaleciendo mis conocimientos en ingeniería de software, arquitectura de aplicaciones, integración de APIs, bases de datos y desarrollo de soluciones impulsadas por IA.
+Actualmente, estoy fortaleciendo mis conocimientos en ingeniería de software, arquitectura de aplicaciones, integración de APIs, bases de datos y desarrollo de soluciones impulsadas por IA mediante proyectos prácticos.
 
-**Áreas de enfoque**
+### Áreas de enfoque
 
 - **Software Engineering:** Desarrollo de aplicaciones web Full-Stack y sistemas empresariales.
 - **AI Integration:** Integración de modelos y servicios de inteligencia artificial en aplicaciones.
@@ -52,26 +52,31 @@ I'm continuously strengthening my knowledge of software architecture, API integr
 ## 🛠️ Technical Stack
 
 ### Frontend Development
+
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,ts,tailwind,sass" alt="Frontend technologies" />
 </p>
 
 ### Backend Development
+
 <p align="left">
   <img src="https://skillicons.dev/icons?i=nodejs,express,fastify" alt="Backend technologies" />
 </p>
 
 ### Databases & Data Management
+
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite" alt="Database technologies" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="Database technologies" />
 </p>
 
 ### ORM & Data Access
+
 <p align="left">
   <img src="https://img.shields.io/badge/Drizzle%20ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black" alt="Drizzle ORM" />
 </p>
 
 ### AI & Intelligent Development
+
 <p align="left">
   <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" />
   <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT" />
@@ -79,6 +84,7 @@ I'm continuously strengthening my knowledge of software architecture, API integr
 </p>
 
 ### Development Tools & Workflow
+
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vite" alt="Development tools" />
 </p>
@@ -92,6 +98,7 @@ I'm continuously strengthening my knowledge of software architecture, API integr
 Full-stack application focused on inventory and business operations management, developed as part of my software development training project.
 
 **Core capabilities**
+
 - Product and inventory management.
 - Purchasing and sales management.
 - Supplier and customer management.
@@ -110,6 +117,7 @@ Full-stack application focused on inventory and business operations management, 
 Landing page designed to present the InvenTrack application and its business-oriented capabilities.
 
 **Technical focus**
+
 - Responsive user interface.
 - Product presentation and navigation.
 - Frontend development and visual structure.
@@ -122,6 +130,7 @@ Landing page designed to present the InvenTrack application and its business-ori
 Personal portfolio website for showcasing projects, technical interests, and professional development.
 
 **Technical focus**
+
 - Frontend architecture and component organization.
 - Responsive design and user experience.
 - Animations and interface interactions.
@@ -134,6 +143,7 @@ Personal portfolio website for showcasing projects, technical interests, and pro
 Web interface project focused on medical planning and digital navigation workflows.
 
 **Technical focus**
+
 - Interface development and navigation.
 - Form interaction and user workflows.
 - Responsive design.
@@ -172,16 +182,21 @@ My development approach is guided by the following principles:
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Alejandrozapata12&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true" alt="GitHub statistics" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alejandrozapata12&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most used languages" />
+
+  <img height="180em"
+    src="https://github-stats-extended.vercel.app/api?username=Alejandrozapata12&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true"
+    alt="GitHub Statistics" />
+
+  <img height="180em"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Alejandrozapata12&layout=compact&hide_border=true&theme=tokyonight&langs_count=8"
+    alt="Top Programming Languages" />
+
 </div>
 
 <div align="center">
-  <img width="95%" src="https://streak-stats.demolab.com?user=Alejandrozapata12&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</div>
-
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Alejandrozapata12&theme=tokyo-night&hide_border=true" alt="GitHub activity graph" />
+  <img width="95%"
+    src="https://streak-stats.demolab.com?user=Alejandrozapata12&theme=tokyonight&hide_border=true"
+    alt="GitHub Contribution Streak" />
 </div>
 
 ---
