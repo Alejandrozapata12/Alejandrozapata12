@@ -1,10 +1,10 @@
 # Alejandro Zapata
-### Full-Stack Web Developer | Business Applications | Software Engineering
+### Full-Stack Software Developer | AI Integration | Data Analytics & Automation
 
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:0F172A,100:2563EB&section=header" alt="Profile banner" />
 
-  <a href="https://www.linkedin.com/in/norbey-alejandro-obando-zapata-3231a0185?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
+  <a href="https://www.linkedin.com/in/norbey-alejandro-obando-zapata-3231a0185">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:alejandrozapt152@gmail.com">
@@ -19,161 +19,161 @@
 
 ## 🇪🇸 Sobre mí
 
-Soy desarrollador web enfocado en construir aplicaciones orientadas a negocio, interfaces funcionales y productos digitales que respondan a necesidades concretas.
+Soy desarrollador de software enfocado en el diseño y construcción de soluciones digitales orientadas a resolver problemas reales de negocio.
 
-Me interesa el desarrollo full-stack, especialmente las aplicaciones empresariales, los sistemas de gestión y los productos SaaS. Busco fortalecer mis fundamentos de ingeniería de software mediante proyectos prácticos, documentación técnica y mejora continua.
+Mi enfoque combina el desarrollo **Full-Stack**, la integración de inteligencia artificial, el análisis de datos y la automatización de procesos.
 
-**Áreas de interés**
-- Desarrollo de aplicaciones web full-stack.
-- Arquitectura y organización de aplicaciones.
-- Integración de APIs y persistencia de datos.
-- Sistemas de gestión y productos SaaS.
-- Calidad del software, mantenibilidad y buenas prácticas.
+Me interesa construir aplicaciones empresariales, sistemas de gestión y herramientas digitales que conecten tecnología, información y procesos de negocio.
 
-Mi objetivo es construir soluciones que no solo funcionen, sino que sean comprensibles, mantenibles y preparadas para evolucionar.
+Actualmente, estoy fortaleciendo mis conocimientos en ingeniería de software, arquitectura de aplicaciones, integración de APIs, bases de datos y desarrollo de soluciones impulsadas por IA.
+
+**Áreas de enfoque**
+
+- **Software Engineering:** Desarrollo de aplicaciones web Full-Stack y sistemas empresariales.
+- **AI Integration:** Integración de modelos y servicios de inteligencia artificial en aplicaciones.
+- **Data Analytics:** Gestión, transformación y análisis de información para apoyar la toma de decisiones.
+- **Process Automation:** Automatización y optimización de procesos mediante herramientas tecnológicas.
+- **Business Applications:** Construcción de soluciones digitales orientadas a necesidades operativas y empresariales.
+
+Mi objetivo es desarrollar soluciones tecnológicas escalables, mantenibles y alineadas con necesidades reales.
 
 ## 🇬🇧 About me
 
-I'm a web developer focused on building business-oriented applications, functional user interfaces, and digital products that address practical needs.
+I'm a software developer focused on designing and building digital solutions that address real business challenges.
 
-I'm interested in full-stack development, particularly business applications, management systems, and SaaS products. I'm continuously strengthening my software engineering fundamentals through hands-on projects, technical documentation, and iterative improvement.
+My interests combine **Full-Stack Development, AI Integration, Data Analytics, and Process Automation**.
 
-**Areas of interest**
-- Full-stack web application development.
-- Application architecture and code organization.
-- API integration and data persistence.
-- Business software and SaaS products.
-- Software quality, maintainability, and engineering best practices.
+I'm particularly interested in business applications, management systems, and digital products that connect software engineering, data, and business processes.
 
-My goal is to build solutions that are not only functional but also understandable, maintainable, and designed to evolve.
+I'm continuously strengthening my knowledge of software architecture, API integration, databases, application development, and AI-powered solutions through practical projects.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Stack
 
 ### Frontend Development
-
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,ts,sass" alt="HTML, CSS, JavaScript, React, Tailwind CSS, TypeScript and Sass" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,ts,tailwind,sass" alt="Frontend technologies" />
 </p>
 
-### Backend Development & Programming
-
+### Backend Development
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,py,java,prisma" alt="Node.js, Express, Python, Java and Prisma" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastify" alt="Backend technologies" />
 </p>
 
-### Databases
-
+### Databases & Data Management
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="PostgreSQL, MySQL and MongoDB" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite" alt="Database technologies" />
+</p>
+
+### ORM & Data Access
+<p align="left">
+  <img src="https://img.shields.io/badge/Drizzle%20ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black" alt="Drizzle ORM" />
+</p>
+
+### AI & Intelligent Development
+<p align="left">
+  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" />
 </p>
 
 ### Development Tools & Workflow
-
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=postman,git,github,vscode" alt="Postman, Git, GitHub and Visual Studio Code" />
-  <img src="https://img.shields.io/badge/SQL-Query%20Language-4479A1?style=flat-square&logo=databricks&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Terminal-Command%20Line-24292F?style=flat-square&logo=windowsterminal&logoColor=white" alt="Terminal" />
-</p>
-
-### AI-Assisted Development
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Claude-AI%20Assistant-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/ChatGPT-AI%20Assistant-10A37F?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT" />
-  <img src="https://img.shields.io/badge/Qwen%20AI-AI%20Assistant-615EFF?style=flat-square" alt="Qwen AI" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vite" alt="Development tools" />
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 01. Inventrack — Business Management Application
+### 01. InvenTrack — Business Management System
 
-A project focused on business management and digital workflows.
+Full-stack application focused on inventory and business operations management, developed as part of my software development training project.
 
-- **Demo:** [View application](https://alejandrozapata12.github.io/inventrack_system/)
-- **Source code:** [GitHub repository](https://github.com/Alejandrozapata12/inventrack_system)
+**Core capabilities**
+- Product and inventory management.
+- Purchasing and sales management.
+- Supplier and customer management.
+- User management and access control.
+- AI-powered business information analysis.
 
-**Technical documentation to explore**
-- Application structure and component organization.
-- Data model and persistence strategy.
-- API contracts, validation, and error handling, where implemented.
-- Authentication and authorization, where implemented.
-- Deployment configuration and known limitations.
+**Technology stack**
 
-### 02. Inventrack — Landing Page
+`React` `TypeScript` `Tailwind CSS` `Node.js` `Fastify` `PostgreSQL` `Drizzle ORM` `Neon` `JWT` `Google Gemini` `Vitest`
 
-A landing page associated with the Inventrack project.
+- **Live application:** [View Demo](https://alejandrozapata12.github.io/inventrack_system/)
+- **Source code:** [GitHub Repository](https://github.com/Alejandrozapata12/inventrack_system)
 
-- **Demo:** [View landing page](https://alejandrozapata12.github.io/langindPageInventrack/)
-- **Source code:** [GitHub repository](https://github.com/Alejandrozapata12/langindPageInventrack)
+### 02. InvenTrack — Product Landing Page
+
+Landing page designed to present the InvenTrack application and its business-oriented capabilities.
 
 **Technical focus**
-- Responsive layout and semantic HTML.
-- Frontend organization and reusable components, where applicable.
-- Accessibility and asset optimization.
-- Product presentation and user navigation.
+- Responsive user interface.
+- Product presentation and navigation.
+- Frontend development and visual structure.
+
+- **Live application:** [View Demo](https://alejandrozapata12.github.io/langindPageInventrack/)
+- **Source code:** [GitHub Repository](https://github.com/Alejandrozapata12/langindPageInventrack)
 
 ### 03. Alejandro Dev — Personal Portfolio
 
-My personal portfolio for presenting development projects and professional interests.
-
-- **Live website:** [Visit portfolio](https://alejozapatadev.vercel.app/)
-- **Source code:** [GitHub repository](https://github.com/Alejandrozapata12/portfolio)
+Personal portfolio website for showcasing projects, technical interests, and professional development.
 
 **Technical focus**
 - Frontend architecture and component organization.
-- Responsive design and accessibility.
-- Animations and interaction patterns, where implemented.
-- Deployment and performance considerations.
+- Responsive design and user experience.
+- Animations and interface interactions.
 
-### 04. Medical Portal PlannerTime
+- **Live website:** [Visit Portfolio](https://alejozapatadev.vercel.app/)
+- **Source code:** [GitHub Repository](https://github.com/Alejandrozapata12/portfolio)
 
-A web project focused on a medical planning portal interface.
+### 04. Medical Portal — PlannerTime
 
-- **Demo:** [View application](https://medical-portal-planner-time.vercel.app/index.html)
-- **Source code:** [GitHub repository](https://github.com/Alejandrozapata12/medicalPortalPlannerTime)
+Web interface project focused on medical planning and digital navigation workflows.
 
 **Technical focus**
-- Navigation and user interaction flows.
-- Form validation and state handling, where implemented.
-- Data management and integrations, where applicable.
-- Accessibility and responsive behavior.
+- Interface development and navigation.
+- Form interaction and user workflows.
+- Responsive design.
+
+- **Live application:** [View Demo](https://medical-portal-planner-time.vercel.app/index.html)
+- **Source code:** [GitHub Repository](https://github.com/Alejandrozapata12/medicalPortalPlannerTime)
 
 ---
 
-## 🧩 Engineering Principles
+## 🧠 Engineering Approach
 
-The following practices guide my learning and development work:
+My development approach is guided by the following principles:
 
-- **Readable code:** meaningful naming, clear responsibilities, and consistent conventions.
-- **Separation of concerns:** organizing presentation, application logic, and data access appropriately.
-- **Input validation:** validating user input and handling expected failures.
-- **Security awareness:** protecting sensitive configuration and applying appropriate access controls.
-- **Testing:** verifying important behavior through suitable tests.
-- **Documentation:** explaining setup, architecture, configuration, and limitations.
-- **Continuous improvement:** refining implementations through debugging, feedback, and code review.
-
-These principles should be evaluated against the actual implementation of each project.
-
-## 📚 Current Focus
-
-- Strengthening frontend and full-stack development fundamentals.
-- Improving application architecture and database design.
-- Practicing testing, debugging, and error handling.
-- Building projects with clear documentation and reproducible setup.
-- Improving deployment workflows and application reliability.
-- Using AI-assisted development tools responsibly and reviewing generated code.
+- **Maintainability:** Writing readable, organized, and understandable code.
+- **Separation of Concerns:** Structuring applications into clear responsibilities.
+- **Data Integrity:** Designing appropriate data structures and validation mechanisms.
+- **API Design:** Building and integrating APIs with consistent communication patterns.
+- **Security:** Applying appropriate authentication, authorization, and configuration practices.
+- **Testing:** Validating application behavior and identifying potential regressions.
+- **Documentation:** Maintaining technical documentation that supports understanding and reproducibility.
+- **Continuous Improvement:** Learning through implementation, debugging, and iteration.
 
 ---
 
-## 📊 GitHub Statistics
+## 🎯 Current Focus
+
+- Advancing Full-Stack Software Engineering skills.
+- Improving backend architecture and API development.
+- Building applications with TypeScript and relational databases.
+- Exploring practical AI integrations in business applications.
+- Developing data analysis and process automation capabilities.
+- Strengthening software testing, security, and deployment practices.
+
+---
+
+## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Alejandrozapata12&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub statistics" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alejandrozapata12&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most used programming languages" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Alejandrozapata12&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true" alt="GitHub statistics" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alejandrozapata12&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most used languages" />
 </div>
 
 <div align="center">
@@ -181,26 +181,26 @@ These principles should be evaluated against the actual implementation of each p
 </div>
 
 <div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Alejandrozapata12&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph" />
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Alejandrozapata12&theme=tokyo-night&hide_border=true" alt="GitHub activity graph" />
 </div>
-
-> **Statistics note:** These cards rely on third-party services. Results may be cached or temporarily unavailable. Public repository activity is not a complete measure of engineering ability. Private contribution visibility and commit totals depend on the service's configuration and access.
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm interested in connecting with developers, engineers, and teams working on web applications, business software, and practical digital products.
+I'm open to connecting with software developers, engineers, technology professionals, and teams building meaningful digital solutions.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/norbey-alejandro-obando-zapata-3231a0185?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
-    <img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+If you're working on software engineering, AI integration, data-driven applications, or business process automation, let's connect.
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/norbey-alejandro-obando-zapata-3231a0185">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:alejandrozapt152@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" />
+    <img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-</p>
+</div>
 
-<p align="center">
-  <sub>Building, learning, and improving one project at a time.</sub>
-</p>
+<div align="center">
+  <sub>Engineering solutions. Connecting technology with business.</sub>
+</div>
